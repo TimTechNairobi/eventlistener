@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display and Count Control</title>
+</head>
+<body>
+
+    
+    <p id="Name">TimTech</p>
+    <button onclick="hiding()">Don't display</button>
+
+    <br><br>
+
+    
+    <p id="count">0</p>
+    <button onclick="addNumber()">Add</button>
+
+    <script>
+    
+        function hiding() {
+            document.getElementById("Name").style.display = "none";
+        }
+
+        
+        let count = 0;
+        function addNumber() {
+            count++;
+            document.getElementById("count").textContent = count;
+        }
+    </script>
+
+</body>
+</html>
